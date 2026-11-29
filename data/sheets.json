@@ -1,0 +1,622 @@
+[
+ {
+  "exp": "006_26001719",
+  "group": "desarrollo",
+  "name": "Oficina técnica de proyectos web (Institut de Cultura de Barcelona)",
+  "que": "Oficina técnica externa que planifica, coordina y sigue los proyectos web, aplicaciones y servicios digitales del Institut de Cultura de Barcelona. Identifica hitos, dependencias y riesgos, vigila calendarios, mantiene la coherencia tecnológica entre proyectos y apoya la definición y validación de soluciones. Incluye el soporte al control del contrato de mantenimiento web y la coordinación de la web del Festival Grec.",
+  "sin": "57.953,80 €",
+  "con": "70.124,10 € (PCAP p. 4)",
+  "dur": "1 año desde el 01/01/2027 (PCAP p. 7)",
+  "pro": "Hasta 3 años más, más 9 meses si no hay nuevo contrato (p. 7). Valor estimado 278.178,24 € (p. 6)",
+  "pago": "Por precios unitarios: 66,44 €/h sénior y 27,18 €/h junior como máximos (p. 4). Periodicidad de factura: no localizada en lo revisado.",
+  "baremo": [
+   [
+    "B1 Metodología y organización",
+    "15",
+    "Juicio de valor (p. 19)"
+   ],
+   [
+    "B2 Coordinación y gobernanza",
+    "15",
+    "Juicio de valor"
+   ],
+   [
+    "B3 Definición de soluciones digitales",
+    "15",
+    "Juicio de valor"
+   ],
+   [
+    "C1 Precio/hora sénior (15) y junior (10)",
+    "25",
+    "(precio máx. − ofertado) / (precio máx. − mejor precio) × puntos (p. 21)"
+   ],
+   [
+    "C2 Seguimiento de proyectos",
+    "10",
+    "Indicadores avanzados 5; monitorización automatizada 5 (p. 21)"
+   ],
+   [
+    "C3 Reporting",
+    "10",
+    "Informe quincenal 3 o semanal 5; informes ejecutivos 5 (p. 22)"
+   ],
+   [
+    "C4 Riesgos e incidencias",
+    "10",
+    "Clasificación 3; escalado 3; trazabilidad 4 (p. 22)"
+   ]
+  ],
+  "anormal": "Más de un 10 % por debajo de la media de las ofertas; con un solo licitador, baja superior al 20 % (p. 23).",
+  "donde": "Electrónica, plataforma de licitación del Ayuntamiento de Barcelona (PCAP p. 15).",
+  "issues": [
+   {
+    "level": "Aviso",
+    "type": "Rango",
+    "text": "Supera 70.000 € con IVA; entra porque el presupuesto base sin IVA es inferior."
+   },
+   {
+    "level": "Falta",
+    "type": "Forma de pago",
+    "text": "No se localizó la periodicidad de facturación."
+   },
+   {
+    "level": "Aviso",
+    "type": "Rango",
+    "text": "El valor estimado con prórrogas es 278.178,24 €."
+   }
+  ]
+ },
+ {
+  "exp": "CONMIX-0310/2026",
+  "group": "desarrollo",
+  "name": "Digitalización con IA del archivo de RRHH y chatbot en la intranet (Ayuntamiento de Reus)",
+  "que": "Sistema en la nube que digitaliza, clasifica y extrae con IA los documentos en papel del archivo de RRHH, con validación asistida por el usuario, firma o sello electrónico y archivo final. Se entrega en un máximo de 6 meses y se mantiene 1 año, incluidos los costes de nube y de IA, con plan de retorno al terminar. Además, un asistente virtual o chatbot con IA generativa en la intranet para consultar normativa, instrucciones y convenio.",
+  "sin": "28.181,76 €",
+  "con": "34.099,93 € (PCAP p. 5)",
+  "dur": "1 año y 6 meses: 6 de suministro y 1 año de soporte y nube (p. 9)",
+  "pro": "Sin prórroga indicada. Modificación del 20 %: valor estimado 33.818,11 € (p. 5)",
+  "pago": "Factura electrónica según art. 198 LCSP (p. 40). Reparto: 27.295,42 € los primeros 6 meses y 6.804,51 € el año de soporte, IVA incluido (p. 5).",
+  "baremo": [
+   [
+    "Precio sistema de digitalización (máx. 18.798,50 €)",
+    "67",
+    "Pi = Pmax × (IMax − Ov) / (IMax − Om) (p. 13)"
+   ],
+   [
+    "Precio asistente virtual (máx. 3.759,70 €)",
+    "13",
+    "Misma fórmula"
+   ],
+   [
+    "Precio soporte, mantenimiento y nube (máx. 5.623,56 €)",
+    "20",
+    "Misma fórmula"
+   ]
+  ],
+  "anormal": "Precio global: 1 licitador, más de 25 puntos bajo el presupuesto; 2, más de 20 puntos bajo la otra oferta; 3, más de 10 puntos bajo la media (con ajustes); 4 o más, más de 10 bajo la media, recalculada si hay ofertas altas (p. 15).",
+  "donde": "Presentación telemática desde el Perfil del contratante del Ayuntamiento de Reus (p. 9).",
+  "issues": [
+   {
+    "level": "Falta",
+    "type": "Forma de pago",
+    "text": "No consta la periodicidad de facturación; solo factura electrónica según el art. 198 LCSP y el reparto por fases."
+   }
+  ]
+ },
+ {
+  "exp": "8004330008-2026-0011604",
+  "group": "software",
+  "name": "Plataforma GLPI en SaaS (Diputación de Tarragona)",
+  "que": "Plataforma de gestión de incidencias e inventario GLPI en modalidad SaaS, con licencias, hosting y mantenimiento avanzado. La usarán hasta 50 técnicos de la Diputación y los consejos comarcales del Camp de Tarragona, Terres de l'Ebre y Baix Penedès. Los usuarios finales, que pueden ser todos los empleados municipales de esas comarcas, reportan incidencias en la plataforma sin contar en la licencia.",
+  "sin": "57.600,00 €",
+  "con": "69.696,00 € (PCAP p. 3)",
+  "dur": "4 años, desde el 01/01/2027 (p. 4 y 32)",
+  "pro": "Sin prórroga. Modificaciones 4 %: valor estimado 59.904,00 € (p. 3)",
+  "pago": "Anual, al inicio de cada suscripción (2027-2030), tras comprobación técnica (p. 5).",
+  "baremo": [
+   [
+    "Oferta económica",
+    "20",
+    "Pv = [1 − ((Ov − Om) / IL) × (1/VP)] × P, con VP = 1 e IL = 57.600 € (p. 41)"
+   ],
+   [
+    "Disponibilidad de la plataforma",
+    "10",
+    "99,01-99,49 %: 2; 99,50-99,74 %: 5; ≥99,75 %: 10 (p. 41)"
+   ],
+   [
+    "Mejoras de mantenimiento",
+    "15",
+    "Horario, paradas programadas y copias: hasta 5 cada una (p. 41-42)"
+   ],
+   [
+    "Plugins adicionales e IA",
+    "30",
+    "Control remoto 10; resto por opciones declaradas (p. 42)"
+   ],
+   [
+    "Datos e integración",
+    "15",
+    "Analítica 10; SITMUN 5 (p. 43)"
+   ],
+   [
+    "Movilidad",
+    "10",
+    "Notificaciones 7; gestión documental 3 (p. 43)"
+   ]
+  ],
+  "anormal": "1 licitador: precio 25 % bajo el presupuesto y más del 80 % de puntos en el resto. 2: puntuación total un 20 % superior a la otra. 3 o más: más de un 10 % sobre la media de puntuaciones, con recálculo si hay puntuaciones bajo el 90 % de la media (p. 43-44).",
+  "donde": "Electrónica (PCAP p. 13), desde el anuncio en contractaciopublica.cat.",
+  "issues": [
+   {
+    "level": "Falta",
+    "type": "Baremo",
+    "text": "Los 30 puntos de plugins e IA no están desglosados por completo."
+   },
+   {
+    "level": "Aviso",
+    "type": "Lugar de presentación",
+    "text": "Presentación electrónica; no se confirmó el nombre de la plataforma en el pliego."
+   }
+  ]
+ },
+ {
+  "exp": "2026-065",
+  "group": "software",
+  "name": "Nóminas y RRHH A3INNUVA en SaaS (Calvià 2000)",
+  "que": "Suscripción SaaS de la aplicación de nóminas y recursos humanos A3INNUVA, que sustituye a A3EQUIPO, con migración completa de la base de datos y acompañamiento de un especialista. Soporte y mantenimiento anual: actualizaciones, cambios legales, consultas e incidencias de lunes a viernes de 9:00 a 16:00 como mínimo. Exige ser Partner Gold de Wolters Kluwer y contar con ISO 9001, 14001, 27001 y ENS de nivel medio.",
+  "sin": "60.450,00 €",
+  "con": "73.144,50 € (PCAP p. 2)",
+  "dur": "3 años desde la formalización (p. 3)",
+  "pro": "No consta en lo revisado; valor estimado del feed igual al presupuesto",
+  "pago": "Conformidad en 30 días y pago en los 30 días siguientes a la aprobación (p. 8).",
+  "baremo": [
+   [
+    "Precio",
+    "80",
+    "(Oferta menor / Oferta del licitador) × 80 (p. 12)"
+   ],
+   [
+    "Demostración: conocimiento funcional",
+    "4",
+    "Juicio de valor (p. 12)"
+   ],
+   [
+    "Demostración: diagnóstico de incidencias",
+    "5",
+    "Juicio de valor (p. 12-13)"
+   ],
+   [
+    "Demostración: normativa laboral y fiscal",
+    "3",
+    "Juicio de valor (p. 13)"
+   ],
+   [
+    "Organización del soporte",
+    "5",
+    "Juicio de valor (puntos según anuncio)"
+   ],
+   [
+    "Comunicación con el usuario",
+    "3",
+    "Juicio de valor (puntos según anuncio)"
+   ]
+  ],
+  "anormal": "\"Los indicados reglamentariamente\" (PCAP p. 7).",
+  "donde": "Licitación electrónica (PCAP p. 6), Plataforma de Contratación del Sector Público según anuncio.",
+  "issues": [
+   {
+    "level": "Aviso",
+    "type": "Rango",
+    "text": "Supera 70.000 € con IVA; entra porque el presupuesto base sin IVA es inferior."
+   },
+   {
+    "level": "Falta",
+    "type": "Prórrogas",
+    "text": "No constan en las secciones revisadas."
+   },
+   {
+    "level": "Aviso",
+    "type": "Baremo",
+    "text": "Los puntos de 2 subcriterios salen del anuncio, no del pliego."
+   },
+   {
+    "level": "Aviso",
+    "type": "Art. 85",
+    "text": "La baja anormal dice \"los indicados reglamentariamente\", sin cifras."
+   },
+   {
+    "level": "Aviso",
+    "type": "Lugar de presentación",
+    "text": "La plataforma sale del anuncio."
+   }
+  ]
+ },
+ {
+  "exp": "300/2026/00590",
+  "group": "software",
+  "name": "Plataforma de clubes de lectura virtuales y ebooks (Ayuntamiento de Madrid)",
+  "que": "Arrendamiento de una plataforma para gestionar clubes de lectura virtuales, con el software, el hardware y las comunicaciones para alojar los ebooks y prestarlos temporalmente. Incluye salas de lectura, licencias de libros electrónicos y mantenimiento, con acceso por usuario y contraseña las 24 horas, todos los días. Debe ser compatible con los navegadores actuales, adaptada a móvil, accesible (RD 1112/2018) y personalizable a la imagen del Ayuntamiento.",
+  "sin": "28.820,96 €",
+  "con": "34.873,36 € (PCAP p. 38)",
+  "dur": "24 meses, inicio previsto 01/12/2026 (p. 39)",
+  "pro": "Hasta 24 meses más (p. 39). Valor estimado 57.641,92 €",
+  "pago": "Trimestral: importe adjudicado dividido entre 8 (p. 38).",
+  "baremo": [
+   [
+    "Precio (descuento sobre el presupuesto)",
+    "35",
+    "Y = M × X / K (X descuento ofertado, K mayor descuento) (p. 40-41)"
+   ],
+   [
+    "Respuesta a incidencias",
+    "20",
+    "Alta 12/10/8; media 6/4/3; baja 2/1 según horas (p. 41-42)"
+   ],
+   [
+    "Disponibilidad de ebooks",
+    "15",
+    "<8 h: 15; 8-12: 10; 12-16: 5; 16-20: 3; 20-24: 1 (p. 42)"
+   ],
+   [
+    "Contenidos adicionales",
+    "30",
+    "Funciones extra de la plataforma, 7,5 puntos cada una (p. 42-43)"
+   ]
+  ],
+  "anormal": "Sobre la baja total (precio más bajas equivalentes del resto): 1 licitador, >25 puntos; 2, 20 puntos más que la otra; 3 o más, 10 puntos sobre la media (p. 43-44).",
+  "donde": "Electrónica (PCAP p. 11 y 40), Plataforma de Contratación del Sector Público según anuncio.",
+  "issues": [
+   {
+    "level": "Aviso",
+    "type": "Lugar de presentación",
+    "text": "La plataforma sale del anuncio."
+   }
+  ]
+ },
+ {
+  "exp": "2026000129/SERV/HAC",
+  "group": "software",
+  "name": "Mantenimiento de control de presencia y firma biométrica (Ayuntamiento de Burgos)",
+  "que": "Mantenimiento, soporte técnico y actualización de dos sistemas del Ayuntamiento de Burgos, en lotes separados: firma electrónica biométrica VIDsigner (lote 1) y control de presencia Evalos 8 (lote 2). En ambos lotes: mantenimiento correctivo, preventivo y adaptativo por cambios normativos o tecnológicos. Incluye nuevas versiones y parches de las licencias y soporte a los usuarios que designe el Ayuntamiento.",
+  "sin": "25.200,00 € (lote 1: 3.975 €/año; lote 2: 4.425 €/año)",
+  "con": "30.492,00 € (PCAP p. 4; un párrafo dice 30.942 €, parece errata)",
+  "dur": "3 años (p. 4)",
+  "pro": "Hasta 2 años más, 8.400 €/año. Valor estimado 42.000 € (p. 4)",
+  "pago": "Mensual según prestaciones, contra factura (p. 15).",
+  "baremo": [
+   [
+    "Precio por anualidad, en cada lote",
+    "100",
+    "Pi = Pmax × (Ofx / Ofi), tal como está escrito: Ofx mayor % de baja sin temeridad, Ofi % de baja valorada. La definición, tal como está redactada, parece invertida (p. 8)"
+   ]
+  ],
+  "anormal": "Art. 85 RGLCAP (p. 9).",
+  "donde": "Plataforma de Contratación del Sector Público; plazo de 10 días hábiles (p. 9).",
+  "issues": [
+   {
+    "level": "Aviso",
+    "type": "Fórmula",
+    "text": "La fórmula del precio, tal como está redactada en el pliego (Pi = Pmax × Ofx / Ofi), parece invertida."
+   },
+   {
+    "level": "Aviso",
+    "type": "Art. 85",
+    "text": "La baja anormal remite al art. 85 del RGLCAP; la ficha no desarrolla sus umbrales."
+   },
+   {
+    "level": "Aviso",
+    "type": "Importe",
+    "text": "El pliego da 30.492 € y en un párrafo 30.942 € con IVA."
+   }
+  ]
+ },
+ {
+  "exp": "2611MS04",
+  "group": "licencias",
+  "name": "Renovación de suscripciones Red Hat (CCMA)",
+  "que": "Renovación por un año de las suscripciones Red Hat que la Corporació Catalana de Mitjans Audiovisuals tiene en mantenimiento hasta el 14/01/2027. Son 17 suscripciones de Red Hat Enterprise Linux Server Standard (nodos físicos o virtuales) y 1 de Red Hat JBoss Enterprise Application Platform de 16 cores. El pliego técnico solo pide la renovación; no incluye desarrollo ni servicios adicionales.",
+  "sin": "22.000,00 €",
+  "con": "26.620,00 € (calculado al 21 %)",
+  "dur": "1 año (PCAP p. 19)",
+  "pro": "No",
+  "pago": "Transferencia el día 30 del mes siguiente a la fecha de factura (p. 8).",
+  "baremo": [
+   [
+    "Precio",
+    "100",
+    "P = N × (Om / Ov) (p. 20)"
+   ]
+  ],
+  "anormal": "Oferta un 20 % inferior a la media de las ofertas (p. 21).",
+  "donde": "Electrónica, Sobre Digital (PCAP p. 5), desde el anuncio en contractaciopublica.cat.",
+  "issues": [
+   {
+    "level": "Aviso",
+    "type": "IVA",
+    "text": "Importe con IVA calculado al 21 %; no se tomó del pliego."
+   }
+  ]
+ },
+ {
+  "exp": "914787/26",
+  "group": "licencias",
+  "name": "Suscripciones BIMcollab (Área Metropolitana de Barcelona)",
+  "que": "Renovación de las suscripciones de BIMcollab del Área Metropolitana de Barcelona: 2 licencias flotantes de BIMcollab Zoom Pro y 50 de BIMcollab Nexus Premium Plan. El software maneja ficheros BCF, el estándar para comunicar incidencias de un modelo BIM entre los participantes de un proyecto. Los técnicos lo usan para detectar colisiones, visualizar y agrupar incidencias y compartirlas desde Nexus.",
+  "sin": "32.793,00 €",
+  "con": "39.679,53 € (PCAP p. 6)",
+  "dur": "3 años (p. 7)",
+  "pro": "No",
+  "pago": "Una factura por cada anualidad, tras verificar el suministro (p. 17).",
+  "baremo": [
+   [
+    "Precio",
+    "100",
+    "Oferta mínima: 100; oferta igual al importe de referencia: 0; proporcional entre ambas; si lo supera, excluida (p. 7-8)"
+   ]
+  ],
+  "anormal": "Parámetros del art. 85 RGLCAP (p. 8).",
+  "donde": "Electrónica, Sobre Digital, desde el anuncio en contractaciopublica.cat (p. 3 y 8).",
+  "issues": [
+   {
+    "level": "Aviso",
+    "type": "Art. 85",
+    "text": "La baja anormal remite al art. 85 del RGLCAP; la ficha no desarrolla sus umbrales."
+   }
+  ]
+ },
+ {
+  "exp": "2026/CO_SSUM/0046",
+  "group": "licencias",
+  "name": "Soporte de 10 licencias CA-Plex (Ayuntamiento de Vitoria-Gasteiz)",
+  "que": "Soporte y mantenimiento, del 01/01/2027 al 31/12/2029, de 10 licencias perpetuas CA-Plex 7.x con las que el Ayuntamiento de Vitoria-Gasteiz mantiene su patrimonio de aplicaciones. El soporte de primer nivel se presta en castellano. El adjudicatario debe ser distribuidor autorizado de CA-Plex y estar homologado por Broadcom para dar soporte de la herramienta.",
+  "sin": "44.628,09 €",
+  "con": "53.999,99 € (calculado al 21 %)",
+  "dur": "Hasta el 31/12/2029 (PPT p. 1)",
+  "pro": "No: prórrogas 0 € (PCAP p. 6)",
+  "pago": "Anual (p. 8).",
+  "baremo": [
+   [
+    "Precio",
+    "75",
+    "75 × (baja de la oferta / baja máxima); la baja máxima computa como mínimo 10 % (p. 11)"
+   ],
+   [
+    "Experiencia por encima de 5 años",
+    "10",
+    "2 puntos por año completo (p. 11)"
+   ],
+   [
+    "Consultas fuera del soporte oficial",
+    "15",
+    "0,5 puntos por consulta (p. 11)"
+   ]
+  ],
+  "anormal": "Criterios del art. 85 RGLCAP sobre la oferta económica (p. 13).",
+  "donde": "Solo electrónica, Plataforma de contratación de Euskadi (p. 5).",
+  "issues": [
+   {
+    "level": "Aviso",
+    "type": "IVA",
+    "text": "Importe con IVA calculado al 21 %; no se tomó del pliego."
+   },
+   {
+    "level": "Aviso",
+    "type": "Art. 85",
+    "text": "La baja anormal remite al art. 85 del RGLCAP; la ficha no desarrolla sus umbrales."
+   }
+  ]
+ },
+ {
+  "exp": "2026CONTRA000112",
+  "group": "licencias",
+  "name": "3 licencias Autodesk AEC Collection (Ayuntamiento de Antequera)",
+  "que": "Suministro por suscripción de 3 licencias Autodesk Architecture, Engineering and Construction Collection para el departamento de Urbanismo, durante 3 años, con soporte técnico de instalación y mantenimiento. Sirve para implantar la metodología BIM en el Ayuntamiento de Antequera. Debe incluir las últimas versiones de Revit, Civil 3D, AutoCAD, InfraWorks, Navisworks, Autodesk Docs y otros programas de la colección.",
+  "sin": "33.600,00 €",
+  "con": "40.656,00 €",
+  "dur": "36 meses (PCAP p. 5)",
+  "pro": "No",
+  "pago": "Contra factura conformada; el soporte anual se abona al final de cada periodo (p. 20).",
+  "baremo": [
+   [
+    "Precio",
+    "100",
+    "Pt = (oferta más baja / oferta valorada) × 100 (p. 11)"
+   ]
+  ],
+  "anormal": "Art. 85 RGLCAP, solo sobre el precio (p. 12).",
+  "donde": "Solo electrónica, herramienta de la Plataforma de Contratación del Sector Público (PCAP p. 8).",
+  "issues": [
+   {
+    "level": "Aviso",
+    "type": "Art. 85",
+    "text": "La baja anormal remite al art. 85 del RGLCAP; la ficha no desarrolla sus umbrales."
+   }
+  ]
+ },
+ {
+  "exp": "310/26",
+  "group": "licencias",
+  "name": "Licencias DocuWare y bolsa de horas (Ayuntamiento de Santander)",
+  "que": "Renovación de las licencias DocuWare del Ayuntamiento de Santander, con actualizaciones y derechos de uso, para mantener su plataforma de gestión documental del 01/01/2027 al 31/12/2029. Debe garantizar el archivado electrónico, la captura y el autoarchivado, el procesamiento e indexación automáticos, el control de accesos y la auditoría. Incluye una bolsa de 50 horas de consultoría para actualización, adaptación o migración de la plataforma.",
+  "sin": "23.170,00 € (licencias 17.170 €; horas 6.000 €)",
+  "con": "28.035,70 €",
+  "dur": "36 meses (Cuadro, apartado 7)",
+  "pro": "No (\"ampliación de plazo: no procede\")",
+  "pago": "Contra factura de lo suministrado; por FACe si supera 5.000 € (PCAP p. 21).",
+  "baremo": [
+   [
+    "Precio",
+    "75",
+    "P = 75 × (PL − Pov) / (PL − Pob) (Cuadro)"
+   ],
+   [
+    "Experiencia DocuWare: antigüedad como partner",
+    "10",
+    "2 / 5 / 8 / 10 puntos según >5, >10, >15, >20 años"
+   ],
+   [
+    "Experiencia en entornos on premise",
+    "10",
+    "2 / 4 / 8 / 10 puntos según número"
+   ],
+   [
+    "Técnicos certificados",
+    "5",
+    "1 / 3 / 4 / 5 puntos según 1, 2, 3, 4 o más"
+   ]
+  ],
+  "anormal": "Oferta inferior en más de 10 puntos porcentuales a la media (Cuadro, apartado 18).",
+  "donde": "Plataforma de Contratación del Sector Público (Cuadro, apartado 15).",
+  "issues": []
+ },
+ {
+  "exp": "26/ANT/59252",
+  "group": "licencias",
+  "name": "Licencia Signals ChemDraw (Universidad de Sevilla)",
+  "que": "Renovación por un año de la licencia Signals ChemDraw University Edition Medium (151 a 300 usuarios) de la Universidad de Sevilla, que vence el 10/11/2026. Se usa para la docencia en varias asignaturas y centros. Incluye soporte telefónico durante el contrato y actualización automática de versiones del software.",
+  "sin": "21.098,00 €",
+  "con": "25.528,58 € (anuncio; el anexo del PCAP cita 25.129,83 € con IVA no deducible)",
+  "dur": "Hasta el 10/11/2027 (Anexo PCAP p. 1)",
+  "pro": "No",
+  "pago": "Facturación anual anticipada desde el 01/01/2027 (Anexo p. 1).",
+  "baremo": [
+   [
+    "Precio",
+    "100",
+    "Puntos = máximo × oferta más baja / oferta del licitador (Anexo III, p. 5)"
+   ]
+  ],
+  "anormal": "Art. 85 RGLCAP (Anexo p. 5).",
+  "donde": "Solo electrónica, herramienta de la Plataforma de Contratación del Sector Público (Anexo p. 4).",
+  "issues": [
+   {
+    "level": "Aviso",
+    "type": "Art. 85",
+    "text": "La baja anormal remite al art. 85 del RGLCAP; la ficha no desarrolla sus umbrales."
+   },
+   {
+    "level": "Aviso",
+    "type": "Importe",
+    "text": "El anuncio da 25.528,58 € con IVA y el anexo del pliego 25.129,83 € (IVA no deducible)."
+   }
+  ]
+ },
+ {
+  "exp": "LIC_000014/2026",
+  "group": "licencias",
+  "name": "Equipos informáticos y licencia AutoCAD LT (SILME, Menorca)",
+  "que": "Suministro en 7 lotes para SILME (Menorca): portátiles de gama alta, ordenadores de gama media, monitor, licencia AutoCAD LT, puntero inalámbrico, mochilas y punto de acceso wifi. El único lote de software es el 4: una licencia AutoCAD LT (1.500 € sin IVA), con instalación y activación en el puesto. Los planos y datos generados deben poder exportarse en formatos abiertos como DXF, sin dependencia del proveedor.",
+  "sin": "15.185,56 €",
+  "con": "18.374,53 € (PCAP p. 3)",
+  "dur": "14 días según el anuncio",
+  "pro": "No aplica (p. 4)",
+  "pago": "30 días desde la entrega de cada lote, contra factura en FACe (p. 8).",
+  "baremo": [
+   [
+    "Precio, en cada lote",
+    "100",
+    "100 × (precio de licitación − oferta) / (precio de licitación − oferta más baja) (p. 6)"
+   ]
+  ],
+  "anormal": "Art. 85 RD 1098/2001 (p. 7).",
+  "donde": "Electrónica, Plataforma de Contratación del Sector Público (p. 6).",
+  "issues": [
+   {
+    "level": "Aviso",
+    "type": "Art. 85",
+    "text": "La baja anormal remite al art. 85 del RGLCAP; la ficha no desarrolla sus umbrales."
+   },
+   {
+    "level": "Aviso",
+    "type": "Plazo",
+    "text": "La duración (14 días) sale del anuncio, no del pliego."
+   },
+   {
+    "level": "Aviso",
+    "type": "Rango",
+    "text": "Solo 1 de los 7 lotes es software (1.500 € sin IVA); el resto es hardware."
+   }
+  ]
+ },
+ {
+  "exp": "962/2026",
+  "group": "mantenimiento",
+  "name": "Mantenimiento de equipos y aplicaciones (Parlamento Vasco)",
+  "que": "Mantenimiento presencial de equipos de la sede del Parlamento Vasco en Vitoria-Gasteiz, en 4 lotes: servidores Huawei, librerías de cintas IBM, centralita Mitel y entorno HPE SimpliVity. Incluye diagnóstico, repuestos, intervención presencial y escalado de incidencias en horario 8x5. Para la telefonía añade gestión de la solución, cambios de configuración, actualización de software e informes.",
+  "sin": "45.700,00 €",
+  "con": "55.297,00 € (calculado al 21 %)",
+  "dur": "1 año desde el 01/01/2027 (PCAP p. 6)",
+  "pro": "No",
+  "pago": "Semestral, contra certificación de servicios (p. 6 y 43).",
+  "baremo": [
+   [
+    "Precio",
+    "75",
+    "(precio más económico / precio valorado) × 75 (p. 12)"
+   ],
+   [
+    "Calidad técnica (juicio de valor)",
+    "25",
+    "Índice, equipamiento, alcance, escalado y medios: 5 puntos cada uno (p. 12)"
+   ]
+  ],
+  "anormal": "No hay parámetro de precio; es anormal la oferta que no garantice las condiciones salariales (p. 12-13).",
+  "donde": "Electrónica, Plataforma de contratación de Euskadi (p. 22).",
+  "issues": [
+   {
+    "level": "Aviso",
+    "type": "IVA",
+    "text": "Importe con IVA calculado al 21 %; no se tomó del pliego."
+   },
+   {
+    "level": "Aviso",
+    "type": "Rango",
+    "text": "El pliego técnico revisado describe sobre todo mantenimiento de hardware y telefonía."
+   },
+   {
+    "level": "Aviso",
+    "type": "Pliego",
+    "text": "El alcance del pliego técnico menciona el año 2025 y su apartado 2.1, el año 2027."
+   }
+  ]
+ },
+ {
+  "exp": "PcPG/2026/829652",
+  "group": "licencias",
+  "name": "Suscripciones Invox de transcripción y dictado (AMTEGA, Galicia)",
+  "que": "Suministro de las suscripciones del software comercial Invox, de transcripción y dictado de voz a texto, para el Instituto de Medicina Legal de Galicia, contratado por AMTEGA (expediente AMT-2027-0009). Es toda la información que da el anuncio: no hay pliegos accesibles para detallar usuarios, plazos ni condiciones.",
+  "sin": "29.040,00 € según el feed. El valor estimado es 24.000 € y 24.000 × 1,21 = 29.040: probablemente el importe sin IVA es 24.000 €",
+  "con": "Probablemente 29.040,00 € (calculado; sin confirmar en pliegos)",
+  "dur": "No consta",
+  "pro": "No consta",
+  "pago": "No consta",
+  "baremo": [
+   [
+    "No consta",
+    "-",
+    "El feed no enlaza pliegos y el robots.txt de contratosdegalicia.gal excluye la ficha"
+   ]
+  ],
+  "anormal": "No consta",
+  "donde": "contratosdegalicia.gal (enlace de la ficha).",
+  "nodocs": true,
+  "issues": [
+   {
+    "level": "Falta",
+    "type": "Pliegos",
+    "text": "No descargados: el feed no los enlaza y el robots.txt de contratosdegalicia.gal excluye la ficha."
+   },
+   {
+    "level": "Falta",
+    "type": "Cuatro bloques",
+    "text": "Sin duración, prórrogas, forma de pago, baremo ni criterio de baja anormal."
+   },
+   {
+    "level": "Aviso",
+    "type": "Importe",
+    "text": "El feed da 29.040 € sin IVA y 24.000 € de valor estimado; probablemente 24.000 € es el importe sin IVA."
+   }
+  ]
+ }
+]

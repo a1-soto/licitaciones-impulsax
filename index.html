@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Angelica Soto">
+<meta name="copyright" content="© 2026 Angelica Soto. Todos los derechos reservados.">
+<title>Licitaciones 24/11/2026</title>
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#17202b;--soft:#5a6573;--line:#d9dee5;--accent:#0b5cad;--tag:#e7eef7}
+@media (prefers-color-scheme:dark){:root{--bg:#12161c;--card:#1a2029;--ink:#e8ecf2;--soft:#9aa6b5;--line:#2e3744;--accent:#7ab6f5;--tag:#243246}}
+:root[data-theme=dark]{--bg:#12161c;--card:#1a2029;--ink:#e8ecf2;--soft:#9aa6b5;--line:#2e3744;--accent:#7ab6f5;--tag:#243246}
+:root[data-theme=light]{--bg:#f6f7f9;--card:#fff;--ink:#17202b;--soft:#5a6573;--line:#d9dee5;--accent:#0b5cad;--tag:#e7eef7}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,sans-serif;overflow-wrap:anywhere}
+select,input{max-width:100%;min-width:0}
+main{max-width:1000px;margin:auto;padding:24px 16px}
+h1{font-size:24px;line-height:1.25;margin:0 0 12px}h3{font-size:14px;margin:16px 0 4px}
+a{color:var(--accent)}.soft{color:var(--soft);font-size:13px}
+.stats{display:flex;flex-wrap:wrap;gap:8px;padding:0;list-style:none}
+.stats li{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px 12px;flex:1 1 150px}.stats b{display:block;font-size:22px}
+nav{display:flex;flex-wrap:wrap;gap:6px;margin:16px 0}
+button,input,select{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:6px;padding:6px 10px}
+button[aria-pressed=true]{background:var(--accent);color:var(--bg);border-color:var(--accent)}input{flex:1 1 200px}
+article{background:var(--card);border:1px solid var(--line);border-radius:8px;margin:8px 0;padding:12px 14px}
+summary{cursor:pointer}.title{font-weight:600}.meta{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;color:var(--soft)}
+.tag{background:var(--tag);border-radius:4px;padding:0 6px;color:var(--ink)}
+.scroll{overflow-x:auto}.warn{background:#b45309;color:#fff;border:0;border-radius:4px;padding:0 6px;font-size:13px;cursor:pointer}table{border-collapse:collapse;width:100%;font-size:13px}td,th{border:1px solid var(--line);padding:5px 8px;text-align:left;vertical-align:top}
+</style>
+</head>
+<body>
+<main>
+<h1>Licitaciones del 24/11/2026: web, software e IA por debajo de 70.000 €</h1>
+<ul class="stats" id="stats"></ul>
+<details><summary>Criterios y límites de esta lista</summary><ul class="soft" id="notes"></ul></details>
+<nav id="nav" aria-label="Filtros">
+<input id="q" type="search" placeholder="Buscar por título, órgano, expediente o CPV" aria-label="Buscar">
+<select id="sort" aria-label="Ordenar"><option value="close">Por fecha de cierre</option><option value="amount">Por importe</option><option value="organo">Por órgano</option></select>
+</nav>
+<p class="soft" id="count" aria-live="polite"></p>
+<div id="list"></div>
+<footer class="soft"><p>© 2026 Angelica Soto. Todos los derechos reservados. Los datos de las licitaciones son de fuentes públicas.</p></footer>
+</main>
+<script src="data/tenders.js"></script>
+<script>
+const D = window.DATA;
+const $ = id => document.getElementById(id);
+const el = (tag, text, cls) => { const e = document.createElement(tag); if (text != null) e.textContent = text; if (cls) e.className = cls; return e; };
+const link = (text, href) => { const a = el('a', text); if (/^https?:/.test(href)) a.href = href; a.target = '_blank'; a.rel = 'noopener'; return a; };
+const eur = n => n == null ? 'no consta' : n.toLocaleString('es-ES', {style: 'currency', currency: 'EUR'});
+const iso = c => c.replace(/(\d\d)\/(\d\d)\/(\d{4})/, '$3-$2-$1');
+D.stats.forEach(([k, v]) => { const li = el('li'); li.append(el('b', v.toLocaleString('es-ES')), el('span', k, 'soft')); $('stats').append(li); });
+D.notes.forEach(n => $('notes').append(el('li', n)));
+const kinds = ['Incluida', 'Incidencias', 'Frontera', 'Nuevo anuncio', 'Descartada', 'Resto del día'];
+const inKind = (r, k) => k === 'Incidencias' ? !!r.d?.issues.length : r.kind === k;
+let kind = 'Incluida';
+kinds.forEach(k => {
+  const b = el('button', `${k} (${D.rows.filter(r => inKind(r, k)).length})`);
+  b.type = 'button'; b.dataset.k = k; b.onclick = () => { kind = k; $('q').value = ''; draw(); };
+  $('nav').insertBefore(b, $('q'));
+});
+function card(r) {
+  const a = el('article'), meta = el('div', null, 'meta');
+  meta.append(el('span', eur(r.amount) + ' sin IVA', 'tag'), el('span', 'Cierre: ' + r.close), el('span', 'Exp. ' + r.exp), el('span', r.organo));
+  a.append(el('div', r.d ? r.d.name : r.title, 'title'), meta);
+  const p = el('p', r.reason + ' ', 'soft'); p.append(link('Ver anuncio', r.link)); a.append(p);
+  if (!r.d) { if (r.cpv) a.append(el('div', 'CPV ' + r.cpv, 'soft')); return a; }
+  const d = r.d, det = el('details');
+  if (kind === 'Incidencias') {
+    const list = el('ul');
+    d.issues.forEach(x => list.append(el('li', `${x.level} · ${x.type}: ${x.text}`)));
+    a.append(list);
+  } else if (d.issues.length) {
+    const b = el('button', `${d.issues.length} incidencia(s)`, 'warn');
+    b.type = 'button';
+    b.onclick = () => { kind = 'Incidencias'; $('q').value = r.exp; draw(); };
+    a.append(b);
+  }
+  det.append(el('summary', 'Los 4 bloques'), el('p', r.title, 'soft'), el('h3', 'Qué piden'), el('p', d.que), el('h3', 'Cuánto pagan'));
+  const ul = el('ul');
+  [['Sin IVA', d.sin], ['Con IVA', d.con], ['Duración', d.dur], ['Prórrogas', d.pro], ['Forma de pago', d.pago]].forEach(([k, v]) => ul.append(el('li', `${k}: ${v}`)));
+  const t = el('table'), wrap = el('div', null, 'scroll');
+  [['Criterio', 'Puntos', 'Cómo se calcula'], ...d.baremo].forEach((row, n) => { const tr = el('tr'); row.forEach(c => tr.append(el(n ? 'td' : 'th', c))); t.append(tr); });
+  wrap.append(t);
+  det.append(ul, el('h3', 'Baremo'), wrap, el('p', 'Baja anormal o temeraria: ' + d.anormal), el('h3', 'Cierre'), el('p', `${r.close}. ${d.donde}`));
+  const docs = el('p', d.nodocs ? 'Pliegos pendientes de descarga manual. ' : 'Pliegos: ');
+  d.docs.forEach(x => docs.append(link(x.kind, x.url), ' '));
+  det.append(docs); a.append(det); return a;
+}
+function draw() {
+  const q = $('q').value.toLowerCase(), s = $('sort').value;
+  const rows = D.rows.filter(r => inKind(r, kind) && [r.title, r.organo, r.exp, r.cpv, r.d?.name].join(' ').toLowerCase().includes(q))
+    .sort((a, b) => s === 'amount' ? (b.amount || 0) - (a.amount || 0) : s === 'organo' ? a.organo.localeCompare(b.organo) : iso(a.close).localeCompare(iso(b.close)));
+  document.querySelectorAll('button[data-k]').forEach(b => b.setAttribute('aria-pressed', b.dataset.k === kind));
+  $('count').textContent = `${rows.length} licitaciones`;
+  $('list').replaceChildren(...rows.map(card));
+}
+$('q').oninput = $('sort').onchange = draw;
+draw();
+</script>
+</body>
+</html>
